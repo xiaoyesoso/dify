@@ -434,5 +434,11 @@
   "types.chatbot": "チャットボット",
   "types.completion": "テキスト生成",
   "types.evaluationWorkflow": "評価ワークフロー",
-  "types.workflow": "ワークフロー"
+  "types.workflow": "ワークフロー",
+  "studio.filters.publishStatus.all": "すべて",
+  "studio.filters.publishStatus.published": "公開済み",
+  "studio.filters.publishStatus.unpublished": "未公開",
+  "studio.filters.publishStatus.label": "公開状態",
+  "studio.cardBadge.published": "公開済み",
+  "studio.cardBadge.unpublished": "未公開"
 }

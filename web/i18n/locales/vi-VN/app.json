@@ -434,5 +434,11 @@
   "types.chatbot": "Chatbot",
   "types.completion": "Hoàn thành",
   "types.evaluationWorkflow": "Quy trình đánh giá",
-  "types.workflow": "Quy trình"
+  "types.workflow": "Quy trình",
+  "studio.filters.publishStatus.all": "Tất cả",
+  "studio.filters.publishStatus.published": "Đã xuất bản",
+  "studio.filters.publishStatus.unpublished": "Chưa xuất bản",
+  "studio.filters.publishStatus.label": "Trạng thái xuất bản",
+  "studio.cardBadge.published": "Đã xuất bản",
+  "studio.cardBadge.unpublished": "Chưa xuất bản"
 }

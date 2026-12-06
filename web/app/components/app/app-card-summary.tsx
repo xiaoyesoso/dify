@@ -2,13 +2,15 @@
 
 import type { AppPartial } from '@dify/contracts/api/console/apps/types.gen'
 import type { ReactNode } from 'react'
+import { cn } from '@langgenius/dify-ui/cn'
+import { useTranslation } from 'react-i18next'
 import AppIcon from '@/app/components/base/app-icon'
 import { AppTypeIcon, AppTypeLabel } from './type-selector'
 
 type AppCardSummaryProps = {
   app: Pick<
     AppPartial,
-    'name' | 'mode' | 'icon' | 'icon_type' | 'icon_background' | 'icon_url' | 'description'
+    'name' | 'mode' | 'icon' | 'icon_type' | 'icon_background' | 'icon_url' | 'description' | 'workflow'
   >
   nameId?: string
   descriptionId?: string
@@ -40,8 +42,11 @@ export default function AppCardSummary({
               {app.name}
             </div>
           </div>
-          <div className="truncate system-2xs-medium-uppercase text-text-tertiary">
-            {typeLabel ?? <AppTypeLabel type={app.mode} />}
+          <div className="flex items-center gap-1 system-2xs-medium-uppercase text-text-tertiary">
+            <span className="truncate">{typeLabel ?? <AppTypeLabel type={app.mode} />}</span>
+            {(app.mode === 'workflow' || app.mode === 'advanced-chat') && (
+              <PublishStatusBadge workflow={app.workflow} />
+            )}
           </div>
         </div>
         {children}
@@ -52,5 +57,24 @@ export default function AppCardSummary({
         </div>
       </div>
     </>
+  )
+}
+
+function PublishStatusBadge({ workflow }: { workflow?: unknown }) {
+  const { t } = useTranslation(['app'])
+  const isPublished = Boolean(workflow)
+  return (
+    <span
+      className={cn(
+        'inline-flex items-center rounded px-1 py-0.5 text-[9px] font-medium leading-tight normal-case',
+        isPublished
+          ? 'bg-util-colors-green-green-50 text-util-colors-green-green-600'
+          : 'bg-util-colors-orange-orange-50 text-util-colors-orange-orange-600',
+      )}
+    >
+      {isPublished
+        ? t(($) => $['studio.cardBadge.published'], { ns: 'app' }))
+        : t(($) => $['studio.cardBadge.unpublished'], { ns: 'app' }))}
+    </span>
   )
 }

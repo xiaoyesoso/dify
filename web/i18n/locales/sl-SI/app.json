@@ -436,5 +436,11 @@
   "types.chatbot": "Klepetalnik",
   "types.completion": "Dopolnjevanje",
   "types.evaluationWorkflow": "Delovni tok za vrednotenje",
-  "types.workflow": "Potek dela"
+  "types.workflow": "Potek dela",
+  "studio.filters.publishStatus.all": "Vsi",
+  "studio.filters.publishStatus.published": "Objavljeno",
+  "studio.filters.publishStatus.unpublished": "Neobjavljeno",
+  "studio.filters.publishStatus.label": "Status objave",
+  "studio.cardBadge.published": "Objavljeno",
+  "studio.cardBadge.unpublished": "Neobjavljeno"
 }

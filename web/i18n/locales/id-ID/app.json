@@ -434,5 +434,11 @@
   "types.chatbot": "Chatbot",
   "types.completion": "Penyelesaian",
   "types.evaluationWorkflow": "Alur kerja evaluasi",
-  "types.workflow": "Alur Kerja"
+  "types.workflow": "Alur Kerja",
+  "studio.filters.publishStatus.all": "Semua",
+  "studio.filters.publishStatus.published": "Dipublikasikan",
+  "studio.filters.publishStatus.unpublished": "Belum dipublikasikan",
+  "studio.filters.publishStatus.label": "Status publikasi",
+  "studio.cardBadge.published": "Dipublikasikan",
+  "studio.cardBadge.unpublished": "Belum dipublikasikan"
 }

@@ -435,5 +435,11 @@
   "types.chatbot": "Chatbot",
   "types.completion": "Finalizare",
   "types.evaluationWorkflow": "Flux de evaluare",
-  "types.workflow": "Flux de lucru"
+  "types.workflow": "Flux de lucru",
+  "studio.filters.publishStatus.all": "Toate",
+  "studio.filters.publishStatus.published": "Publicat",
+  "studio.filters.publishStatus.unpublished": "Nepublicat",
+  "studio.filters.publishStatus.label": "Status de publicare",
+  "studio.cardBadge.published": "Publicat",
+  "studio.cardBadge.unpublished": "Nepublicat"
 }

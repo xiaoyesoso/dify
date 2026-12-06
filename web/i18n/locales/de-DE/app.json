@@ -434,5 +434,11 @@
   "types.chatbot": "Chatbot",
   "types.completion": "Vervollständigung",
   "types.evaluationWorkflow": "Evaluierungs-Workflow",
-  "types.workflow": "Arbeitsablauf"
+  "types.workflow": "Arbeitsablauf",
+  "studio.filters.publishStatus.all": "Alle",
+  "studio.filters.publishStatus.published": "Veröffentlicht",
+  "studio.filters.publishStatus.unpublished": "Nicht veröffentlicht",
+  "studio.filters.publishStatus.label": "Veröffentlichungsstatus",
+  "studio.cardBadge.published": "Veröffentlicht",
+  "studio.cardBadge.unpublished": "Nicht veröffentlicht"
 }

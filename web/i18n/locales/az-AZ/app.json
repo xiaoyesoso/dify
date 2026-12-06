@@ -434,5 +434,11 @@
   "types.chatbot": "Çatbot",
   "types.completion": "Tamamlama",
   "types.evaluationWorkflow": "Qiymətləndirmə iş axını",
-  "types.workflow": "İş axını"
+  "types.workflow": "İş axını",
+  "studio.filters.publishStatus.all": "Hamısı",
+  "studio.filters.publishStatus.published": "Dərc edilmiş",
+  "studio.filters.publishStatus.unpublished": "Dərc edilməmiş",
+  "studio.filters.publishStatus.label": "Dərc statusu",
+  "studio.cardBadge.published": "Dərc edilmiş",
+  "studio.cardBadge.unpublished": "Dərc edilməmiş"
 }

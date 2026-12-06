@@ -436,5 +436,11 @@
   "types.chatbot": "Чат-бот",
   "types.completion": "Завершение",
   "types.evaluationWorkflow": "Процесс оценки",
-  "types.workflow": "Рабочий процесс"
+  "types.workflow": "Рабочий процесс",
+  "studio.filters.publishStatus.all": "Все",
+  "studio.filters.publishStatus.published": "Опубликовано",
+  "studio.filters.publishStatus.unpublished": "Не опубликовано",
+  "studio.filters.publishStatus.label": "Статус публикации",
+  "studio.cardBadge.published": "Опубликовано",
+  "studio.cardBadge.unpublished": "Не опубликовано"
 }

@@ -721,6 +721,14 @@ class ConsoleAppRepository(ConsoleApps, DiscoveryApps, RelatedApps):
             if params.openapi_visible:
                 filters.append(App.enable_api.is_(True))
 
+        # Published status only applies to versioned app types (workflow and advanced-chat).
+        # Other app types (chatbot, completion, agent-chat) have no draft/published snapshot.
+        if params.published is not None:
+            filters.append(App.mode.in_([AppMode.WORKFLOW, AppMode.ADVANCED_CHAT]))
+            if params.published:
+                filters.append(App.workflow_id.is_not(None))
+            else:
+                filters.append(App.workflow_id.is_(None))
         if params.is_created_by_me:
             filters.append(App.created_by == user_id)
         elif params.accessible_app_ids is not None:

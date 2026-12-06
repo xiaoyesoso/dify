@@ -123,6 +123,10 @@ class AppListBaseQuery(BaseModel):
     tag_ids: list[str] | None = Field(default=None, description="Filter by tag IDs")
     creator_ids: list[str] | None = Field(default=None, description="Filter by creator account IDs")
     is_created_by_me: bool | None = Field(default=None, description="Filter by creator")
+    published: bool | None = Field(
+        default=None,
+        description="Filter by publication status (only applies to workflow and advanced-chat apps)",
+    )
 
     @field_validator("tag_ids", mode="before")
     @classmethod

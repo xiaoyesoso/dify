@@ -434,5 +434,11 @@
   "types.chatbot": "Sohbet botu",
   "types.completion": "Tamamlama",
   "types.evaluationWorkflow": "Değerlendirme iş akışı",
-  "types.workflow": "İş Akışı"
+  "types.workflow": "İş Akışı",
+  "studio.filters.publishStatus.all": "Tümü",
+  "studio.filters.publishStatus.published": "Yayınlandı",
+  "studio.filters.publishStatus.unpublished": "Yayınlanmadı",
+  "studio.filters.publishStatus.label": "Yayın durumu",
+  "studio.cardBadge.published": "Yayınlandı",
+  "studio.cardBadge.unpublished": "Yayınlanmadı"
 }

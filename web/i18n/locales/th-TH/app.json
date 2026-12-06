@@ -434,5 +434,11 @@
   "types.chatbot": "แชทบอท",
   "types.completion": "เสร็จสมบูรณ์",
   "types.evaluationWorkflow": "เวิร์กโฟลว์การประเมิน",
-  "types.workflow": "กระบวนการทำงาน"
+  "types.workflow": "กระบวนการทำงาน",
+  "studio.filters.publishStatus.all": "ทั้งหมด",
+  "studio.filters.publishStatus.published": "เผยแพร่แล้ว",
+  "studio.filters.publishStatus.unpublished": "ยังไม่เผยแพร่",
+  "studio.filters.publishStatus.label": "สถานะการเผยแพร่",
+  "studio.cardBadge.published": "เผยแพร่แล้ว",
+  "studio.cardBadge.unpublished": "ยังไม่เผยแพร่"
 }

@@ -435,5 +435,11 @@
   "types.chatbot": "Chatbot",
   "types.completion": "Terminaison",
   "types.evaluationWorkflow": "Workflow d’évaluation",
-  "types.workflow": "Flux de travail"
+  "types.workflow": "Flux de travail",
+  "studio.filters.publishStatus.all": "Tous",
+  "studio.filters.publishStatus.published": "Publié",
+  "studio.filters.publishStatus.unpublished": "Non publié",
+  "studio.filters.publishStatus.label": "Statut de publication",
+  "studio.cardBadge.published": "Publié",
+  "studio.cardBadge.unpublished": "Non publié"
 }

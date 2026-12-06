@@ -434,5 +434,11 @@
   "types.chatbot": "챗봇",
   "types.completion": "완료",
   "types.evaluationWorkflow": "평가 워크플로",
-  "types.workflow": "워크플로우"
+  "types.workflow": "워크플로우",
+  "studio.filters.publishStatus.all": "전체",
+  "studio.filters.publishStatus.published": "게시됨",
+  "studio.filters.publishStatus.unpublished": "게시되지 않음",
+  "studio.filters.publishStatus.label": "게시 상태",
+  "studio.cardBadge.published": "게시됨",
+  "studio.cardBadge.unpublished": "게시되지 않음"
 }

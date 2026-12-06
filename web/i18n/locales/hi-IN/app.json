@@ -434,5 +434,11 @@
   "types.chatbot": "चैटबॉट",
   "types.completion": "समाप्ति",
   "types.evaluationWorkflow": "मूल्यांकन वर्कफ़्लो",
-  "types.workflow": "वर्कफ़्लो"
+  "types.workflow": "वर्कफ़्लो",
+  "studio.filters.publishStatus.all": "सभी",
+  "studio.filters.publishStatus.published": "प्रकाशित",
+  "studio.filters.publishStatus.unpublished": "अप्रकाशित",
+  "studio.filters.publishStatus.label": "प्रकाशन स्थिति",
+  "studio.cardBadge.published": "प्रकाशित",
+  "studio.cardBadge.unpublished": "अप्रकाशित"
 }

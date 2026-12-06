@@ -41,6 +41,9 @@ export const appListQueryParsers = {
   sort_by: parseAsStringLiteral(zGetAppsQuery.shape.sort_by.unwrap().unwrap().options).withDefault(
     zGetAppsQuery.shape.sort_by.parse(undefined),
   ),
+  published: parseAsStringLiteral(['all', 'published', 'unpublished'])
+    .withDefault('all')
+    .withOptions({ history: 'push' }),
   keywords: parseAsString.withDefault('').withOptions({
     limitUrlUpdates: debounce(APP_LIST_SEARCH_DEBOUNCE_MS),
   }),

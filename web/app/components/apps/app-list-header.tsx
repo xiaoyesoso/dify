@@ -17,6 +17,7 @@ import {
 } from '@/app/components/step-by-step-tour/target-registry'
 import { CreateAppEntry } from '@/features/app-creation/entry'
 import { TagFilter } from '@/features/tag-management/tag-filter'
+import { AppPublishStatusFilter } from './app-publish-status-filter'
 import { AppSortFilter } from './app-sort-filter'
 import { AppTypeFilter } from './app-type-filter'
 import CreatorsFilter from './creators-filter'
@@ -35,6 +36,7 @@ type AppListHeaderProps = {
   keywords: string
   creatorIDs: string[]
   sortBy: AppListSortBy
+  published: AppListUrlQuery['published']
   isBuilderEnabled: boolean
   isBuilderFeaturePending?: boolean
   onCategoryChange: (category: AppListCategory) => void
@@ -42,6 +44,7 @@ type AppListHeaderProps = {
   onKeywordsChange: (keywords: string) => void
   onCreatorIDsChange: (creatorIDs: string[]) => void
   onSortByChange: (sortBy: AppListSortBy) => void
+  onPublishedChange: (published: AppListUrlQuery['published']) => void
   onCreateBlank: () => void
   onCreateTemplate: () => void
   onImportDSL: () => void
@@ -56,6 +59,7 @@ export function AppListHeader({
   keywords,
   creatorIDs,
   sortBy,
+  published,
   isBuilderEnabled,
   isBuilderFeaturePending = false,
   onCategoryChange,
@@ -63,6 +67,7 @@ export function AppListHeader({
   onKeywordsChange,
   onCreatorIDsChange,
   onSortByChange,
+  onPublishedChange,
   onCreateBlank,
   onCreateTemplate,
   onImportDSL,
@@ -104,6 +109,9 @@ export function AppListHeader({
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
           <AppTypeFilter value={category} onValueChange={onCategoryChange} />
+          {(category === 'all' || category === 'workflow' || category === 'advanced-chat') && (
+            <AppPublishStatusFilter value={published} onValueChange={onPublishedChange} />
+          )}
           <TagFilter
             type="app"
             value={tagIDs}

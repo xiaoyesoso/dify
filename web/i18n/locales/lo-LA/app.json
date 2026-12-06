@@ -434,5 +434,11 @@
   "types.chatbot": "ແຊັດບັອດ (Chatbot)",
   "types.completion": "ຕົວສ້າງຂໍ້ຄວາມ",
   "types.evaluationWorkflow": "ເວີກໂຟລວການປະເມີນ",
-  "types.workflow": "Workflow"
+  "types.workflow": "Workflow",
+  "studio.filters.publishStatus.all": "ທັງໝົດ",
+  "studio.filters.publishStatus.published": "ເຜີຍແຜ່",
+  "studio.filters.publishStatus.unpublished": "ຍັງບໍ່ເຜີຍແຜ່",
+  "studio.filters.publishStatus.label": "ສະຖານະການເຜີຍແຜ່",
+  "studio.cardBadge.published": "ເຜີຍແຜ່",
+  "studio.cardBadge.unpublished": "ຍັງບໍ່ເຜີຍແຜ່"
 }

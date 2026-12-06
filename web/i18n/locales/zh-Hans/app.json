@@ -434,5 +434,11 @@
   "types.chatbot": "聊天助手",
   "types.completion": "文本生成",
   "types.evaluationWorkflow": "评测工作流",
-  "types.workflow": "工作流"
+  "types.workflow": "工作流",
+  "studio.filters.publishStatus.all": "全部",
+  "studio.filters.publishStatus.published": "已发布",
+  "studio.filters.publishStatus.unpublished": "未发布",
+  "studio.filters.publishStatus.label": "发布状态",
+  "studio.cardBadge.published": "已发布",
+  "studio.cardBadge.unpublished": "未发布"
 }

@@ -434,5 +434,11 @@
   "types.chatbot": "چت‌بات",
   "types.completion": "تکمیل",
   "types.evaluationWorkflow": "گردش‌کار ارزیابی",
-  "types.workflow": "گردش کار"
+  "types.workflow": "گردش کار",
+  "studio.filters.publishStatus.all": "همه",
+  "studio.filters.publishStatus.published": "منتشر شده",
+  "studio.filters.publishStatus.unpublished": "منتشر نشده",
+  "studio.filters.publishStatus.label": "وضعیت انتشار",
+  "studio.cardBadge.published": "منتشر شده",
+  "studio.cardBadge.unpublished": "منتشر نشده"
 }

@@ -438,5 +438,11 @@
   "types.chatbot": "روبوت دردشة",
   "types.completion": "إكمال",
   "types.evaluationWorkflow": "سير عمل التقييم",
-  "types.workflow": "سير العمل (Workflow)"
+  "types.workflow": "سير العمل (Workflow)",
+  "studio.filters.publishStatus.all": "الكل",
+  "studio.filters.publishStatus.published": "منشور",
+  "studio.filters.publishStatus.unpublished": "غير منشور",
+  "studio.filters.publishStatus.label": "حالة النشر",
+  "studio.cardBadge.published": "منشور",
+  "studio.cardBadge.unpublished": "غير منشور"
 }
